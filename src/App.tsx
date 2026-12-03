@@ -116,14 +116,16 @@ function App() {
           /* Authenticated Application */
           <main className="w-full min-w-0">
 
-            <div className="flex justify-end items-center gap-3 mb-3">
+            <div className="flex justify-center items-center gap-3 mb-3">
+
               <span className="text-white text-xs">
+                <span className="font-bold">User :  </span>
                 {session.user.email}
               </span>
 
               <button
                 onClick={() => void handleLogout()}
-                className="px-3 py-1 text-xs rounded bg-red-700 hover:bg-red-800 text-white"
+                className="px-3 py-1 text-xs rounded bg-red-700 hover:bg-red-800 text-white font-semibold"
               >
                 Logout
               </button>
