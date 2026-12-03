@@ -136,11 +136,10 @@ const Details = () => {
         if (
             !newData.svcno.trim() ||
             !newData.name.trim() ||
-            !newData.mobile.trim() ||
             !newData.email.trim() ||
             !newData.expireOn.trim()
         ) {
-            alert("Please enter Service Number, Name, Mobile Number, Email and Expiry Date.");
+            alert("Please enter Service Number, Name, Email and Expiry Date.");
             return;
         }
 
