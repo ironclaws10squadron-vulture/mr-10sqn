@@ -245,7 +245,7 @@ const Details = () => {
                         <col className="w-10" />
                         <col className="w-14" />
                         <col className="w-15" />
-                        <col className="w-18" />
+                        <col className="w-25" />
                         <col className="w-10" />
                         <col className="w-10" />
                         <col className="w-8" />
