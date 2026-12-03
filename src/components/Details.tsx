@@ -346,7 +346,7 @@ const Details = () => {
                         void fetchRecords();
                     }}
                     disabled={loading || saving}
-                    className="text-white text-xs hover:text-blue-200 disabled:opacity-50"
+                    className="text-white text-[0.65rem] font-semibold rounded-sm disabled:opacity-50 bg-green-500 hover:bg-green-600 px-2 py-1 cursor-pointer"
                 >
                     Refresh
                 </button>
