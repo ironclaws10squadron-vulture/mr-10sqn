@@ -1,0 +1,48 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+@keyframes slowBlink {
+    0%, 100% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0.2;
+    }
+}
+
+.animate-slow-blink {
+    animation: slowBlink 2s ease-in-out infinite;
+}
+
+
+html,
+body,
+#root {
+    min-height: 100%;
+    width: 100%;
+    margin: 0;
+}
+
+body {
+    min-width: 320px;
+    overflow-x: hidden;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+/* Expiry indicator animation */
+@keyframes slowBlink {
+    0%, 100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.3;
+    }
+}
+
+.animate-slow-blink {
+    animation: slowBlink 2.5s ease-in-out infinite;
+}
